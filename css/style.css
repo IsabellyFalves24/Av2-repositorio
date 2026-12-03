@@ -1,0 +1,82 @@
+/*Toda essa primeira parte é de config/rest de tags. Aprendi isso nesse projeto*/
+
+:root {
+
+    --cor-fundo: #f8f9fc;
+    --cor-card: #ffffff;
+    --cor-texto: #1e2430;
+    --cor-texto-suave: #5b6478;
+    --cor-azul: #2563eb;
+    --cor-azul-claro: #e8eefc;
+    --cor-borda: #e6e9f0;
+
+    --fonte-titulo: "Plus Jakarta Sans", sans-serif;
+    --fonte-texto: "Inter", sans-serif;
+
+    --raio: 16px;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: var(--fonte-texto);
+    background-color: var(--cor-fundo);
+    color: var(--cor-texto);
+    line-height: 1.6;
+    padding-bottom: 70px;
+}
+
+img {
+    max-width: 100%;
+    display: block;
+}
+
+ul {
+    list-style: none;
+}
+
+a {
+    text-decoration: none;
+    color: inherit;
+}
+
+h1, h2, h3 {
+    font-family: var(--fonte-titulo);
+    line-height: 1.2;
+}
+
+/*Aqui começa a stylização*/
+
+.cabecalho {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 16px 20px;
+    background: var(--cor-fundo);
+    position: sticky;
+    top: 0;
+    z-index: 10;
+}
+
+.logo {
+    font-family: var(--fonte-titulo);
+    font-weight: 800;
+}
+
+.nav-top {
+    display: flex;
+    gap: 20px;
+    font-size: 0.95rem;
+}
+
+.nav-top a.ativo {
+    color: var(--cor-azul);
+}
