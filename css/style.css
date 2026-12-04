@@ -486,7 +486,7 @@ h1, h2, h3 {
     }
 
 
-    .footer {
+    .rodape{
         display: flex;
         justify-content: space-between;
         max-width: 1000px;
@@ -498,7 +498,7 @@ h1, h2, h3 {
         display: none;
     }
 
-    .footer-feito {
+    .feito-feito {
         display: block;
     }
 }
