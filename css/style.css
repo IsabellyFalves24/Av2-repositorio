@@ -80,3 +80,66 @@ h1, h2, h3 {
 .nav-top a.ativo {
     color: var(--cor-azul);
 }
+
+.hero {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    padding: 24px 20p 40px;
+}
+
+.hero-foto {
+    width: 140px;
+    height: 140px;
+    border-radius: 50%;
+    object-fit: cover;
+    border: 4px 16px;
+    box-shadow: 0 px 16px rgba(30, 36, 48, 0.12);
+}
+
+.hero-texto h1 {
+    font-size: 1.8rem;
+    font-weight: 800;
+    margin-top: 20px;
+}
+
+.subtítulo {
+    color: var(--cor-azul);
+    font-weight: 600;
+    margin: 6px 0 16px;
+}
+
+.hero-texto strong {
+    color: var(--cor-texto);
+}
+
+.habilidades {
+    margin-top: 28px;
+}
+
+.rotulo-cinza {
+    font-family: var(--fonte-texto);
+    font-size: 0.75rem;
+    font-weight: 600;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+    color: #8a93a8;
+    margin-bottom: 12px;
+}
+
+.chips {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 8px;
+}
+
+.chips li{
+    background: var(--cor-azul-claro);
+    color: var(--cor-texto);
+    font-size: 0.85rem;
+    padding: 6px 14px;
+    border-radius: 1000px;
+}
+
