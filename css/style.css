@@ -143,7 +143,6 @@ h1, h2, h3 {
     border-radius: 1000px;
 }
 
-/* ========== PROJETOS ========== */
 .projetos {
     padding: 24px 20px 40px;
 }
@@ -239,3 +238,167 @@ h1, h2, h3 {
 .card-link:hover {
     color: var(--cor-azul);
 }
+
+
+.contato {
+    padding: 24px 20px 40px;
+    display: flex;
+    flex-direction: column;
+    gap: 24px;
+}
+
+.contato-info h2 {
+    font-size: 1.6rem;
+    font-weight: 700;
+    margin-bottom: 8px;
+}
+
+.contato-info > p {
+    color: var(--cor-texto-suave);
+    font-size: 0.95rem;
+}
+
+.botoes-contato {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 12px;
+    margin: 16px 0;
+}
+
+.btn-outline {
+    background: var(--cor-card);
+    border: 1px solid var(--cor-borda);
+    border-radius: 12px;
+    padding: 12px;
+    text-align: center;
+    font-weight: 600;
+    font-size: 0.9rem;
+    transition: background 0.2s;
+}
+
+.btn-outline:hover {
+    background: var(--cor-azul-claro);
+}
+
+.redes {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 8px;
+    background: var(--cor-card);
+    border: 1px solid var(--cor-borda);
+    border-radius: 12px;
+    padding: 12px;
+    font-size: 0.85rem;
+    color: var(--cor-texto-suave);
+}
+
+.redes a {
+    background: var(--cor-azul-claro);
+    color: var(--cor-texto);
+    padding: 4px 12px;
+    border-radius: 8px;
+}
+
+.formulario {
+    background: var(--cor-card);
+    border-radius: var(--raio);
+    padding: 20px;
+    box-shadow: 0 2px 12px rgba(30, 36, 48, 0.08);
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+.formulario label {
+    font-size: 0.85rem;
+    font-weight: 600;
+}
+
+.formulario input,.formulario textarea {
+    width: 100%;
+    font-family: var(--fonte-texto);
+    font-size: 0.9rem;
+    background: var(--cor-fundo);
+    border: 1px solid var(--cor-borda);
+    border-radius: 10px;
+    padding: 12px;
+    margin-bottom: 8px;
+}
+
+.formulario textarea {
+    resize: vertical;
+}
+
+.formulario input:focus, .formulario textarea:focus {
+    outline: 2px solid var(--cor-azul);
+    border-color: transparent;
+}
+
+.btn-primario {
+    background: var(--cor-azul);
+    color: #fff;
+    font-family: var(--fonte-texto);
+    font-weight: 600;
+    font-size: 0.95rem;
+    border: none;
+    border-radius: 12px;
+    padding: 14px;
+    cursor: pointer;
+    transition: background 0.2s;
+}
+
+.btn-primario:hover {
+    background: #1d4ed8;
+}
+
+.form-msg {
+    font-size: 0.85rem;
+    min-height: 1.2em;
+}
+
+.form-msg.erro { color: #dc2626; }
+.form-msg.sucesso { color: #16a34a; }
+
+/* ========== RODAPÉ ========== */
+.footer {
+  text-align: center;
+  font-size: 0.8rem;
+  color: #8a93a8;
+  padding: 24px 20px;
+  border-top: 1px solid var(--cor-borda);
+  margin: 0 20px;
+}
+
+.footer-email {
+  font-family: monospace;
+  margin-bottom: 4px;
+}
+
+.footer-feito {
+  display: none; /* só aparece no desktop */
+}
+
+.nav-bottom {
+    position: fixed;
+    bottom: 0;
+    left: 0;
+    right: 0;
+    display: flex;
+    justify-content: space-around;
+    background: var(--cor-card);
+    border-top: 1px solid var(--cor-borda);
+    padding: 12px 0;
+    font-size: 0.75rem;
+    color: var(--cor-texto-suave);
+    z-index: 10;
+}
+
+.nav-bottom a.ativo, .nav-top a.ativo {
+    color: var(--cor-azul);
+}
+
+.nav-top a[href="#projetos"] {
+    display: none;
+}
+
