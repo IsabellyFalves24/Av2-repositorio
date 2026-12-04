@@ -402,3 +402,104 @@ h1, h2, h3 {
     display: none;
 }
 
+@media (min-width: 768px) {
+
+    body {
+        padding-bottom: 0;
+    }
+
+
+    .header {
+        padding-inline: max(20px, calc((100% - 1000px) / 2));
+        background: rgba(248, 249, 252, 0.9);
+    }
+
+    .nav-top a[href="#projetos"] {
+        display: inline;
+    }
+
+    .nav-top a {
+        padding: 6px 14px;
+        border-radius: 999px;
+    }
+
+    .nav-top a.ativo {
+        background: var(--cor-azul-claro);
+        color: var(--cor-texto);
+    }
+
+
+    .hero, .projetos, .contato {
+        max-width: 1000px;
+        margin: 0 auto;
+        padding: 64px 20px;
+    }
+
+    .hero {
+        display: grid;
+        grid-template-columns: 1fr 240px;
+        grid-template-areas:
+        "texto foto"
+        "habilidades habilidades";
+        align-items: center;
+        gap: 32px 48px;
+        text-align: left;
+    }
+
+    .hero-texto { grid-area: texto; }
+    .hero-foto { grid-area: foto; width: 220px; height: 220px; }
+    .habilidades { grid-area: habilidades; margin-top: 16px; }
+
+    .hero-texto h1 {
+        font-size: 2.6rem;
+        margin-top: 0;
+    }
+
+    .chips {
+        justify-content: flex-start;
+    }
+
+    .cards {
+        flex-direction: row;
+    }
+
+    .card {
+        flex: 1;
+    }
+
+    .contato {
+        flex-direction: row;
+        align-items: flex-start;
+        gap: 64px;
+    }
+
+    .contato-info, .formulario {
+        flex: 1;
+    }
+
+    .botoes-contato {
+        display: none; 
+    }
+
+    .nav-bottom {
+        display: none;
+    }
+
+
+    .footer {
+        display: flex;
+        justify-content: space-between;
+        max-width: 1000px;
+        margin: 0 auto;
+        padding: 32px 20px;
+    }
+
+    .footer-email {
+        display: none;
+    }
+
+    .footer-feito {
+        display: block;
+    }
+}
+
